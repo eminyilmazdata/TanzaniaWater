@@ -1,0 +1,25 @@
+{
+  "run_id": "20260401_090730_catboost_baseline",
+  "created_at": "2026-04-01T09:10:36.436583+00:00",
+  "git_commit": null,
+  "config_path": "configs/catboost_baseline.yaml",
+  "experiment_name": "catboost_baseline",
+  "model": "catboost",
+  "primary_metric": "oof_classification_rate",
+  "oof_classification_rate": 0.745976430976431,
+  "class_names": [
+    "functional",
+    "functional needs repair",
+    "non functional"
+  ],
+  "proba_columns": [
+    "proba_0",
+    "proba_1",
+    "proba_2"
+  ],
+  "n_train": 59400,
+  "n_test": 14850,
+  "cv_n_splits": 5,
+  "final_catboost_iterations": 400,
+  "median_best_iteration_cv": 259.0
+}

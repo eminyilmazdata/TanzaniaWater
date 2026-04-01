@@ -1,0 +1,25 @@
+{
+  "run_id": "20260401_133552_rf_baseline",
+  "created_at": "2026-04-01T13:36:12.577109+00:00",
+  "git_commit": null,
+  "config_path": "configs/rf_baseline.yaml",
+  "experiment_name": "rf_baseline",
+  "model": "random_forest",
+  "primary_metric": "oof_classification_rate",
+  "oof_classification_rate": 0.8082659932659932,
+  "class_names": [
+    "functional",
+    "functional needs repair",
+    "non functional"
+  ],
+  "proba_columns": [
+    "proba_0",
+    "proba_1",
+    "proba_2"
+  ],
+  "n_train": 59400,
+  "n_test": 14850,
+  "cv_n_splits": 5,
+  "median_best_iteration_cv": null,
+  "final_rf_n_estimators": 400
+}

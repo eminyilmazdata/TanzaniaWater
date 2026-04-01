@@ -1,0 +1,9 @@
+                         precision    recall  f1-score   support
+
+             functional     0.8156    0.8410    0.8281     32259
+functional needs repair     0.4767    0.3912    0.4298      4317
+         non functional     0.7983    0.7902    0.7943     22824
+
+               accuracy                         0.7888     59400
+              macro avg     0.6969    0.6742    0.6841     59400
+           weighted avg     0.7843    0.7888    0.7862     59400

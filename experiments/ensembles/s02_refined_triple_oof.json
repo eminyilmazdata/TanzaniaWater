@@ -1,0 +1,14 @@
+{
+  "oof_classification_rate": 0.812996632996633,
+  "weights": [
+    0.185,
+    0.625,
+    0.19
+  ],
+  "run_dirs": [
+    "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+    "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+    "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+  ],
+  "step": 0.005
+}

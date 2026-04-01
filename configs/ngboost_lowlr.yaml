@@ -1,0 +1,17 @@
+# NGBoost — smaller step size (often needs more rounds; early stopping applies)
+
+experiment_name: ngboost_lowlr
+model: ngboost
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+early_stopping_rounds: 80
+
+ngboost:
+  n_estimators: 800
+  learning_rate: 0.03
+  minibatch_frac: 1.0

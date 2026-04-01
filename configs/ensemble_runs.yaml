@@ -1,0 +1,14 @@
+# Used by: python -m taarifa.ensemble.s01_tune_combos --runs-yaml configs/ensemble_runs.yaml
+#
+# One directory per model key; each folder must have oof_proba.csv + manifest.json
+# (from: python -m taarifa.training.s01_run_experiment --config configs/<model>_baseline.yaml).
+#
+# To try XGB / RF / NGBoost variants, change only those keys to another experiments/runs/<id>;
+# keep other families on baselines or any runs you prefer.
+
+catboost: experiments/runs/20260401_090730_catboost_baseline
+lightgbm: experiments/runs/20260401_093015_lightgbm_baseline
+xgboost: experiments/runs/20260401_101146_xgboost_baseline
+random_forest: experiments/runs/20260401_133552_rf_baseline
+extra_trees: experiments/runs/20260401_135736_extra_trees_baseline
+ngboost: experiments/runs/20260401_133832_ngboost_baseline

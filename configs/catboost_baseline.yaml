@@ -1,0 +1,37 @@
+# CatBoost multiclass baseline. Native categorical columns + frequency features from the pipeline.
+# Docs: https://catboost.ai/en/docs/references/training-parameters/
+
+experiment_name: catboost_baseline
+model: catboost
+
+# Root folder with TrainingSetValues.csv, TestSetValues.csv, labels CSVs.
+data_dir: data
+# Fixes shuffle/split and CatBoost random_seed for reproducible runs.
+random_state: 42
+
+cv:
+  # Stratified K-fold: number of OOF folds (more folds = more stable OOF, slower).
+  n_splits: 5
+
+# Stop boosting when validation metric does not improve for this many iterations (CatBoost uses it).
+early_stopping_rounds: 50
+
+catboost:
+  # Max trees in the ensemble; higher → more capacity but slower; paired with learning_rate.
+  iterations: 900
+  # Step size per tree; lower → needs more iterations, often smoother fit; higher → faster, risk of instability.
+  learning_rate: 0.055
+  # Tree depth; higher → more interactions, easier to overfit.
+  depth: 7
+  # L2 on leaf weights; higher → stronger smoothing / less overfitting.
+  l2_leaf_reg: 3.5
+  # Minimum rows in a leaf; higher → simpler trees, less overfitting.
+  min_data_in_leaf: 18
+  # How row subsampling is done (Bernoulli = per-tree bagging-style).
+  bootstrap_type: Bernoulli
+  # Fraction of rows used per tree (stochastic boosting); lower → more randomness, often better generalization.
+  subsample: 0.85
+  # Column subsample per tree (“random subspace”); lower → less overfitting, more diversity.
+  rsm: 0.85
+  # Re-weight classes in the loss toward balance (helps imbalanced targets).
+  auto_class_weights: Balanced

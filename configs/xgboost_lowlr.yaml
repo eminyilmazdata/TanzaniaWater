@@ -1,0 +1,25 @@
+# XGBoost — lower learning rate, more capacity (still early-stopped per fold)
+
+experiment_name: xgboost_lowlr
+model: xgboost
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+early_stopping_rounds: 50
+
+xgboost:
+  n_estimators: 3500
+  learning_rate: 0.03
+  max_depth: 8
+  min_child_weight: 1.0
+  subsample: 0.85
+  colsample_bytree: 0.85
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  gamma: 0.0
+  tree_method: hist
+  use_sample_weight_balanced: true

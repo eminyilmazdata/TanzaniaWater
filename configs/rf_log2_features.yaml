@@ -1,0 +1,20 @@
+# RandomForest — log2 max_features (different split randomness vs sqrt)
+
+experiment_name: rf_log2_features
+model: random_forest
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+early_stopping_rounds: 50
+
+random_forest:
+  n_estimators: 400
+  max_depth: null
+  min_samples_leaf: 2
+  min_samples_split: 2
+  max_features: log2
+  class_weight: balanced

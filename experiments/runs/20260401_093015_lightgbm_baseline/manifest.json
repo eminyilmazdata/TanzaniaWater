@@ -1,0 +1,25 @@
+{
+  "run_id": "20260401_093015_lightgbm_baseline",
+  "created_at": "2026-04-01T09:31:13.825220+00:00",
+  "git_commit": null,
+  "config_path": "configs/lightgbm_baseline.yaml",
+  "experiment_name": "lightgbm_baseline",
+  "model": "lightgbm",
+  "primary_metric": "oof_classification_rate",
+  "oof_classification_rate": 0.7702693602693602,
+  "class_names": [
+    "functional",
+    "functional needs repair",
+    "non functional"
+  ],
+  "proba_columns": [
+    "proba_0",
+    "proba_1",
+    "proba_2"
+  ],
+  "n_train": 59400,
+  "n_test": 14850,
+  "cv_n_splits": 5,
+  "median_best_iteration_cv": 126.0,
+  "final_lgbm_n_estimators": 206
+}

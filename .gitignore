@@ -1,0 +1,24 @@
+.DS_Store
+
+# CatBoost training artifacts (repo root)
+catboost_info/
+
+# Large per-run binaries (keep manifest.json / metrics.json / config in git if desired)
+experiments/runs/**/model/
+experiments/runs/**/oof_proba.csv
+experiments/runs/**/test_proba.csv
+
+# Ensemble outputs (commit s01_top / s02_refined / s03_chosen; keep huge search JSON local)
+experiments/ensembles/*
+!experiments/ensembles/s01_top_combinations.json
+!experiments/ensembles/s02_refined_triple_oof.json
+!experiments/ensembles/s02_refined_candidates.json
+!experiments/ensembles/s03_chosen_blend.json
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env

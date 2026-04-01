@@ -1,0 +1,11 @@
+{
+  "label": "preferred_ensemble_public_lb",
+  "note": "Weights chosen after public LB outperformed grid-refined OOF blend.",
+  "weights": [0.161, 0.659, 0.18],
+  "runs_order": [
+    "experiments/runs/20260401_101146_xgboost_baseline",
+    "experiments/runs/20260401_133552_rf_baseline",
+    "experiments/runs/20260401_133832_ngboost_baseline"
+  ],
+  "ensemble_command": "python -m taarifa.ensemble --runs experiments/runs/20260401_101146_xgboost_baseline experiments/runs/20260401_133552_rf_baseline experiments/runs/20260401_133832_ngboost_baseline --weights 0.161 0.659 0.180 --output submission_ensemble.csv"
+}

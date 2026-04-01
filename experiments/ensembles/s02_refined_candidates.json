@@ -1,0 +1,284 @@
+{
+  "source_top_combinations": "/Users/eminyilmaz/Dev/taarifa_water/experiments/ensembles/s01_top_combinations.json",
+  "labels": "/Users/eminyilmaz/Dev/taarifa_water/data/TrainingSetLabels.csv",
+  "settings": {
+    "step": 0.005,
+    "samples": 4000,
+    "seed": 42,
+    "min_margin": 0.0003
+  },
+  "submit_primary_candidate": {
+    "rank_index": 0,
+    "models": [
+      "xgboost",
+      "random_forest",
+      "ngboost"
+    ],
+    "n_models": 3,
+    "oof_original_combo_search": 0.8128619528619528,
+    "oof_refined": 0.812996632996633,
+    "gain_vs_original": 0.00013468013468020956,
+    "weights_refined": [
+      0.185,
+      0.625,
+      0.18999999999999995
+    ],
+    "run_dirs": [
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+    ],
+    "refinement_method": "grid_step=0.005"
+  },
+  "submit_runner_up": {
+    "rank_index": 4,
+    "models": [
+      "catboost",
+      "xgboost",
+      "random_forest",
+      "ngboost"
+    ],
+    "n_models": 4,
+    "oof_original_combo_search": 0.8125589225589226,
+    "oof_refined": 0.812929292929293,
+    "gain_vs_original": 0.00037037037037035425,
+    "weights_refined": [
+      0.004174373899488015,
+      0.1867432413191851,
+      0.6132462027575017,
+      0.19583618202382497
+    ],
+    "run_dirs": [
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_090730_catboost_baseline",
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+      "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+    ],
+    "refinement_method": "dirichlet_samples=4000 seed=46"
+  },
+  "margin_best_minus_runner_up": 6.734006734010478e-05,
+  "suggest_second_submission_for_runner_up": true,
+  "note": "If margin <= min_margin, top two are close on OOF; runner-up may be worth a second slot. If margin is large, submit primary only.",
+  "refined_ranked": [
+    {
+      "rank_index": 0,
+      "models": [
+        "xgboost",
+        "random_forest",
+        "ngboost"
+      ],
+      "n_models": 3,
+      "oof_original_combo_search": 0.8128619528619528,
+      "oof_refined": 0.812996632996633,
+      "gain_vs_original": 0.00013468013468020956,
+      "weights_refined": [
+        0.185,
+        0.625,
+        0.18999999999999995
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "grid_step=0.005"
+    },
+    {
+      "rank_index": 4,
+      "models": [
+        "catboost",
+        "xgboost",
+        "random_forest",
+        "ngboost"
+      ],
+      "n_models": 4,
+      "oof_original_combo_search": 0.8125589225589226,
+      "oof_refined": 0.812929292929293,
+      "gain_vs_original": 0.00037037037037035425,
+      "weights_refined": [
+        0.004174373899488015,
+        0.1867432413191851,
+        0.6132462027575017,
+        0.19583618202382497
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_090730_catboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=46"
+    },
+    {
+      "rank_index": 1,
+      "models": [
+        "xgboost",
+        "random_forest",
+        "extra_trees",
+        "ngboost"
+      ],
+      "n_models": 4,
+      "oof_original_combo_search": 0.8127946127946128,
+      "oof_refined": 0.8129124579124579,
+      "gain_vs_original": 0.00011784511784507234,
+      "weights_refined": [
+        0.14726553400706732,
+        0.6521095994046683,
+        0.0226375895855585,
+        0.17798727700270597
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_135736_extra_trees_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=43"
+    },
+    {
+      "rank_index": 2,
+      "models": [
+        "catboost",
+        "xgboost",
+        "random_forest",
+        "extra_trees",
+        "ngboost"
+      ],
+      "n_models": 5,
+      "oof_original_combo_search": 0.8127104377104377,
+      "oof_refined": 0.8125757575757576,
+      "gain_vs_original": -0.00013468013468009854,
+      "weights_refined": [
+        0.0014666684589410368,
+        0.13308680161918438,
+        0.597399776685915,
+        0.07801732585411118,
+        0.19002942738184833
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_090730_catboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_135736_extra_trees_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=44"
+    },
+    {
+      "rank_index": 7,
+      "models": [
+        "catboost",
+        "lightgbm",
+        "xgboost",
+        "random_forest",
+        "ngboost"
+      ],
+      "n_models": 5,
+      "oof_original_combo_search": 0.8121380471380472,
+      "oof_refined": 0.8124579124579124,
+      "gain_vs_original": 0.00031986531986527567,
+      "weights_refined": [
+        0.05328328672053931,
+        0.019516106025354033,
+        0.17448086180874295,
+        0.5869069510487037,
+        0.16581279439665988
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_090730_catboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_093015_lightgbm_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=49"
+    },
+    {
+      "rank_index": 5,
+      "models": [
+        "lightgbm",
+        "xgboost",
+        "random_forest",
+        "ngboost"
+      ],
+      "n_models": 4,
+      "oof_original_combo_search": 0.8125589225589226,
+      "oof_refined": 0.8123569023569024,
+      "gain_vs_original": -0.00020202020202020332,
+      "weights_refined": [
+        0.01053242274052421,
+        0.15561387738676202,
+        0.5995257987676562,
+        0.2343279011050574
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_093015_lightgbm_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=47"
+    },
+    {
+      "rank_index": 3,
+      "models": [
+        "lightgbm",
+        "xgboost",
+        "random_forest",
+        "extra_trees",
+        "ngboost"
+      ],
+      "n_models": 5,
+      "oof_original_combo_search": 0.8127104377104377,
+      "oof_refined": 0.8121548821548822,
+      "gain_vs_original": -0.0005555555555555314,
+      "weights_refined": [
+        0.014758928320707373,
+        0.13955467499019464,
+        0.7288580213867066,
+        0.012611650275319772,
+        0.10421672502707162
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_093015_lightgbm_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_135736_extra_trees_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=45"
+    },
+    {
+      "rank_index": 6,
+      "models": [
+        "catboost",
+        "lightgbm",
+        "xgboost",
+        "random_forest",
+        "extra_trees",
+        "ngboost"
+      ],
+      "n_models": 6,
+      "oof_original_combo_search": 0.8122895622895623,
+      "oof_refined": 0.8121212121212121,
+      "gain_vs_original": -0.00016835016835015093,
+      "weights_refined": [
+        0.003726265765381636,
+        0.010260589268711314,
+        0.11050691750983337,
+        0.6399516048660765,
+        0.013258140041935993,
+        0.22229648254806136
+      ],
+      "run_dirs": [
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_090730_catboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_093015_lightgbm_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_101146_xgboost_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133552_rf_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_135736_extra_trees_baseline",
+        "/Users/eminyilmaz/Dev/taarifa_water/experiments/runs/20260401_133832_ngboost_baseline"
+      ],
+      "refinement_method": "dirichlet_samples=4000 seed=48"
+    }
+  ]
+}

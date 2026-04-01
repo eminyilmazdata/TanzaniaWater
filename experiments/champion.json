@@ -1,0 +1,4 @@
+{
+  "best_run_dir": null,
+  "note": "Set best_run_dir to experiments/runs/<id> with highest oof_classification_rate in manifest.json"
+}

@@ -1,0 +1,37 @@
+# XGBoost multiclass — native categorical support + sample_weight balanced (see below).
+# Docs: https://xgboost.readthedocs.io/en/stable/parameter.html
+
+experiment_name: xgboost_baseline
+model: xgboost
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+early_stopping_rounds: 50
+
+xgboost:
+  # Max boosting rounds; trainer may cap final trees using CV median best iteration.
+  n_estimators: 2000
+  # Step size; lower → more rounds needed; higher → faster convergence, may overfit.
+  learning_rate: 0.05
+  # Maximum tree depth; higher → more interactions, stronger fit, overfit risk.
+  max_depth: 8
+  # Minimum sum of instance weight needed in a child; higher → more conservative splits.
+  min_child_weight: 1.0
+  # Row subsample per tree.
+  subsample: 0.85
+  # Column subsample per tree.
+  colsample_bytree: 0.85
+  # L1 regularization.
+  reg_alpha: 0.0
+  # L2 regularization.
+  reg_lambda: 1.0
+  # Minimum loss reduction to make a split; higher → fewer splits (regularization).
+  gamma: 0.0
+  # hist = fast histogram-based algorithm.
+  tree_method: hist
+  # If true, applies sklearn balanced class weights to training rows (multiclass).
+  use_sample_weight_balanced: true

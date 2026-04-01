@@ -1,0 +1,17 @@
+# NGBoost — more trees at default-ish LR (early stopping trims per fold)
+
+experiment_name: ngboost_more_rounds
+model: ngboost
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+early_stopping_rounds: 50
+
+ngboost:
+  n_estimators: 900
+  learning_rate: 0.05
+  minibatch_frac: 1.0

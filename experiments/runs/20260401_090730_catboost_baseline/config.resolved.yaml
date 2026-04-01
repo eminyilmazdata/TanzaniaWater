@@ -1,0 +1,17 @@
+experiment_name: catboost_baseline
+model: catboost
+data_dir: data
+random_state: 42
+cv:
+  n_splits: 5
+early_stopping_rounds: 50
+catboost:
+  iterations: 900
+  learning_rate: 0.055
+  depth: 7
+  l2_leaf_reg: 3.5
+  min_data_in_leaf: 18
+  bootstrap_type: Bernoulli
+  subsample: 0.85
+  rsm: 0.85
+  auto_class_weights: Balanced

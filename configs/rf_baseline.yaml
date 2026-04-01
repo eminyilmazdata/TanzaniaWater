@@ -1,0 +1,28 @@
+# RandomForest — categoricals ordinal-encoded inside each CV fold (no leakage). No boosting early stopping.
+# Docs: https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html
+
+experiment_name: rf_baseline
+model: random_forest
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+# Unused for RF in this codebase (kept for config parity with boosting runs).
+early_stopping_rounds: 50
+
+random_forest:
+  # Number of trees in the forest; more → lower variance OOB/OOF estimates, slower train & predict.
+  n_estimators: 400
+  # Max depth of each tree; null = expand until leaves are pure (or min_samples_* stop growth).
+  max_depth: null
+  # Minimum samples per leaf; higher → smoother decision boundaries, less overfitting.
+  min_samples_leaf: 2
+  # Minimum samples to split a node; higher → shallower trees.
+  min_samples_split: 2
+  # Features considered per split: sqrt ≈ √(p); log2 is more aggressive subsampling.
+  max_features: sqrt
+  # Re-weight classes when building trees (helps imbalance).
+  class_weight: balanced

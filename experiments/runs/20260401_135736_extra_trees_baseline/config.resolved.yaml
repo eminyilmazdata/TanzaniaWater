@@ -1,0 +1,57 @@
+experiment_name: extra_trees_baseline
+model: extra_trees
+data_dir: data
+random_state: 42
+cv:
+  n_splits: 5
+early_stopping_rounds: 50
+catboost:
+  iterations: 900
+  learning_rate: 0.055
+  depth: 7
+  l2_leaf_reg: 3.5
+  min_data_in_leaf: 18
+  bootstrap_type: Bernoulli
+  subsample: 0.85
+  rsm: 0.85
+  auto_class_weights: Balanced
+lightgbm:
+  n_estimators: 2000
+  learning_rate: 0.05
+  num_leaves: 63
+  min_child_samples: 20
+  subsample: 0.85
+  colsample_bytree: 0.85
+  reg_alpha: 0.0
+  reg_lambda: 0.0
+  class_weight: balanced
+xgboost:
+  n_estimators: 2000
+  learning_rate: 0.05
+  max_depth: 8
+  min_child_weight: 1.0
+  subsample: 0.85
+  colsample_bytree: 0.85
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  gamma: 0.0
+  tree_method: hist
+  use_sample_weight_balanced: true
+random_forest:
+  n_estimators: 400
+  max_depth: null
+  min_samples_leaf: 2
+  min_samples_split: 2
+  max_features: sqrt
+  class_weight: balanced
+extra_trees:
+  n_estimators: 400
+  max_depth: null
+  min_samples_leaf: 2
+  min_samples_split: 2
+  max_features: sqrt
+  class_weight: balanced
+ngboost:
+  n_estimators: 500
+  learning_rate: 0.05
+  minibatch_frac: 1.0

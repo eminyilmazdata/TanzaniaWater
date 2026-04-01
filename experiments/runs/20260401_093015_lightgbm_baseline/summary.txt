@@ -1,0 +1,28 @@
+Waterpoint model — out-of-fold (5-fold stratified) results
+============================================================
+Competition metric: classification rate = (# correct predictions) / (# rows).
+Same as accuracy; best possible is 1.0. Test-set rate is only visible on the leaderboard.
+Below: OOF classification rate on training data (proxy for generalization).
+
+OOF classification rate: 0.770269
+
+Per-class report (OOF):
+                         precision    recall  f1-score   support
+
+             functional     0.8368    0.7883    0.8118     32259
+functional needs repair     0.3471    0.5675    0.4307      4317
+         non functional     0.8142    0.7832    0.7984     22824
+
+               accuracy                         0.7703     59400
+              macro avg     0.6660    0.7130    0.6803     59400
+           weighted avg     0.7925    0.7703    0.7790     59400
+
+
+Confusion matrix rows=true, columns=predicted:
+                         functional  functional needs repair  non functional
+true \ pred                                                                 
+functional                    25429                     3325            3505
+functional needs repair        1293                     2450             574
+non functional                 3665                     1284           17875
+
+Submission: submission.csv

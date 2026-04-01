@@ -1,0 +1,27 @@
+# ExtraTrees — like RandomForest but splits are more random (often more diverse for ensembles).
+# Same ordinal encoding as RF. Docs: sklearn.ensemble.ExtraTreesClassifier
+
+experiment_name: extra_trees_baseline
+model: extra_trees
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+# Unused for ExtraTrees here (parity with other configs).
+early_stopping_rounds: 50
+
+extra_trees:
+  # Number of trees; more → lower variance, slower.
+  n_estimators: 400
+  # null = grow deep subject to min_samples_*.
+  max_depth: null
+  # Larger values → simpler leaves, less overfitting.
+  min_samples_leaf: 2
+  # Larger values → fewer splits.
+  min_samples_split: 2
+  # Feature subsampling at each split.
+  max_features: sqrt
+  class_weight: balanced

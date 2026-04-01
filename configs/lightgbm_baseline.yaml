@@ -1,0 +1,34 @@
+# LightGBM multiclass — histogram boosting; categoricals handled in pipeline (Categorical dtype).
+# Docs: https://lightgbm.readthedocs.io/en/latest/Parameters.html
+
+experiment_name: lightgbm_baseline
+model: lightgbm
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+# Early stopping on validation set during each CV fold (and for final model schedule).
+early_stopping_rounds: 50
+
+lightgbm:
+  # Upper bound on boosting rounds; actual trees = min(this, early stopping best iteration + buffer in trainer).
+  n_estimators: 2000
+  # Shrinkage per tree; lower → more trees needed, often better generalization; higher → faster fit, may overfit.
+  learning_rate: 0.05
+  # Max leaves per tree (2^max_depth style complexity); higher → more expressive, easier to overfit.
+  num_leaves: 63
+  # Minimum data in a leaf; higher → simpler trees, less overfitting.
+  min_child_samples: 20
+  # Row subsample per tree.
+  subsample: 0.85
+  # Column subsample per tree.
+  colsample_bytree: 0.85
+  # L1 regularization on leaf weights; higher → sparser/simpler splits.
+  reg_alpha: 0.0
+  # L2 regularization on leaf weights; higher → smoother, less overfitting.
+  reg_lambda: 0.0
+  # Per-class sample weights for imbalanced targets (sklearn-style).
+  class_weight: balanced

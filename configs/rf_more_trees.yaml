@@ -1,0 +1,20 @@
+# RandomForest — more estimators (slower, often smoother probabilities)
+
+experiment_name: rf_more_trees
+model: random_forest
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+early_stopping_rounds: 50
+
+random_forest:
+  n_estimators: 800
+  max_depth: null
+  min_samples_leaf: 2
+  min_samples_split: 2
+  max_features: sqrt
+  class_weight: balanced

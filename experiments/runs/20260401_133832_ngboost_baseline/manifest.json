@@ -1,0 +1,25 @@
+{
+  "run_id": "20260401_133832_ngboost_baseline",
+  "created_at": "2026-04-01T13:46:46.902302+00:00",
+  "git_commit": null,
+  "config_path": "configs/ngboost_baseline.yaml",
+  "experiment_name": "ngboost_baseline",
+  "model": "ngboost",
+  "primary_metric": "oof_classification_rate",
+  "oof_classification_rate": 0.7348148148148148,
+  "class_names": [
+    "functional",
+    "functional needs repair",
+    "non functional"
+  ],
+  "proba_columns": [
+    "proba_0",
+    "proba_1",
+    "proba_2"
+  ],
+  "n_train": 59400,
+  "n_test": 14850,
+  "cv_n_splits": 5,
+  "median_best_iteration_cv": 197.0,
+  "final_ngb_n_estimators": 247
+}

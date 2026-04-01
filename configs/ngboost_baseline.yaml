@@ -1,0 +1,22 @@
+# NGBoost — probabilistic boosting (multiclass k_categorical); uses same ordinal+numeric encoding as RF.
+# Docs: https://stanfordmlgroup.github.io/ngboost/1-useage.html
+
+experiment_name: ngboost_baseline
+model: ngboost
+
+data_dir: data
+random_state: 42
+
+cv:
+  n_splits: 5
+
+# Used inside NGBoost trainer for validation-based early stopping.
+early_stopping_rounds: 50
+
+ngboost:
+  # Boosting stages; more → more capacity; paired with learning_rate and early stopping.
+  n_estimators: 500
+  # Step size for natural gradient; lower → need more rounds; higher → faster, may overshoot.
+  learning_rate: 0.05
+  # Fraction of training rows per boosting step; <1.0 adds stochasticity (can help generalization).
+  minibatch_frac: 1.0
