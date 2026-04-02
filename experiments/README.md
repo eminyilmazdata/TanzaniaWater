@@ -68,7 +68,7 @@ python -m taarifa.training.s01_run_experiment --config configs/ngboost_baseline.
 Or the default CatBoost config:
 
 ```bash
-python train_predict.py
+python -m taarifa.training.s01_run_experiment --config configs/catboost_baseline.yaml
 ```
 
 Each run creates `experiments/runs/<timestamp>_<experiment_name>/` with:
